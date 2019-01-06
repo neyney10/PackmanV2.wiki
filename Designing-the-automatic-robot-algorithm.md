@@ -20,3 +20,11 @@ We divided the robot into 3 parts:
 - and the robot itself.
 
 ![](https://github.com/neyney10/PackmanV2/blob/master/Other/GitHubMedia/RobotStructure.png)
+# Integration with Play
+## The "AutomaticRobot" class Interface
+Because the only way we can control the player in game using the "Play" server is by giving the player's next orientation passed into the "Play.rotate(orientation)" and initializing starting position of the player using the "Play.initLocation(Location)" we created the following interface:
+
+- public void calculate(); - calculation of the algorithm.
+- public double getPlayerOrientation(); - get the orientation for the "Play.rotate()"
+- public Point3D getPlayerStartPosition(); - get the starting position of the player for the "Play.initLocation()"
+- public void refreshGameStatus(Game game);
