@@ -1,15 +1,20 @@
-# The Purpose
 # The Robot
 The purpose of the robot is to play for us! we can create a bot that would play the game
 and will try to get as much points as possible!
 # The Algorithm
 ## Why Different Versions?
-We firstly design a greedy algorithm which acts as a pacman, but then we encountered a problem that he thought too much like a pacman while it isn't and tried to move through walls, without any success unfortunately.
+We firstly designed a greedy algorithm which acts as a pacman, but then we encountered a problem that he thought too much like a pacman while it isn't and tried to move through walls, without any success unfortunately.
 we decided to further improve the algorithm and eventually we ended up with different versions of implementations.
 ## The Versions
 ### SonicAlgorithmV1
 First Version: please see the Algorithm's page.
-### SonicAlgorithmV1
-First Version: please see the Algorithm's page.
-# The Idea
+### SonicAlgorithmV2
+Second Version: please see the Algorithm's page.
+### SonicAlgorithmV3
+Third Version: please see the Algorithm's page.
 # Robot Structure
+We wanted to make the robot as much composite as possible, as the end user can assemble all the pieces together to create his own type of robot!
+We divided the robot into 3 parts:
+- The Strategy algorithm - which are one of the above.
+- The Path Finding algorithm (Such as Dijkstra) which the strategy algorithm can use.
+- and the robot itself.
