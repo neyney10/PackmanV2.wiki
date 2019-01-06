@@ -8,7 +8,7 @@ We wanted to take advantage of the Time left bonus score, therefore we will aide
 ### How we do that
 - Starting position: the algorithm calculates the paths of all pacmans and determined which is the last fruit that's get eaten, the robot will instantiate at that last fruit position.
 - Play Style: the robot will eat the closest fruits he finds nearby, calculating the air-distance.
-> Play play = new Play("scenario.csv");
-> Game game = new Game(play.getBoard());
-> RobotPathFindingAlgorithm pathFindingAlgorithm = new DijkstraAlgorithm(game);
-> RobotAlgorithm algorithm = new SonicAlgorithmV2();
+ > Play play = new Play("scenario.csv");
+ > Game game = new Game(play.getBoard());
+ > RobotPathFindingAlgorithm pathFindingAlgorithm = new DijkstraAlgorithm(game);
+ > RobotAlgorithm algorithm = new SonicAlgorithmV2();
