@@ -1,1 +1,1 @@
-Hello!
+All Rights reserved to Adi Lichy and Ofek Bader
