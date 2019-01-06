@@ -19,4 +19,4 @@ We divided the robot into 3 parts:
 - The Path Finding algorithm (Such as Dijkstra) which the strategy algorithm can use.
 - and the robot itself.
 
-![Robot Strucutre](Other/GitHubMedia/RobotStructure.png)
+![Robot Strucutre](https://github.com/neyney10/PackmanV2/tree/master/Other/GitHubMedia/RobotStructure.png)
