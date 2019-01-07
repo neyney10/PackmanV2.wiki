@@ -11,4 +11,4 @@ We wanted to take advantage of the Time left bonus score, therefore we will aide
  > Play play = new Play("scenario.csv");
  > Game game = new Game(play.getBoard());
  > RobotPathFindingAlgorithm pathFindingAlgorithm = new DijkstraAlgorithm(game);
- > RobotAlgorithm algorithm = new SonicAlgorithmV2();
+ > RobotAlgorithm algorithm = new SonicAlgorithmV2(pathFindingAlgorithm);
