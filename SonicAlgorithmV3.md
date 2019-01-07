@@ -1,5 +1,5 @@
 # Robot's algorithms
-## The Third on in the collection
+## The Third in the collection
 This is the Third algorithm we implemented, as an improvement to Version 2  & 1.
 ## The Algorithm
 ### The Idea
