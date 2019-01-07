@@ -7,11 +7,11 @@ We firstly designed a greedy algorithm which acts as a pacman, but then we encou
 we decided to further improve the algorithm and eventually we ended up with different versions of implementations.
 ## The Versions
 ### SonicAlgorithmV1
-First Version: please see the Algorithm's page.
+First Version: please see the https://github.com/neyney10/PackmanV2/wiki/SonicAlgorithmV1[https://github.com/neyney10/PackmanV2/wiki/SonicAlgorithmV1](https://github.com/neyney10/PackmanV2/wiki/SonicAlgorithmV1)
 ### SonicAlgorithmV2
-Second Version: please see the Algorithm's page.
+Second Version: please see the [https://github.com/neyney10/PackmanV2/wiki/SonicAlgorithmV2](https://github.com/neyney10/PackmanV2/wiki/SonicAlgorithmV2).
 ### SonicAlgorithmV3
-Third Version: please see the Algorithm's page.
+Third Version: please see the [https://github.com/neyney10/PackmanV2/wiki/SonicAlgorithmV3](https://github.com/neyney10/PackmanV2/wiki/SonicAlgorithmV3).
 # Robot Structure
 We wanted to make the robot as much composite as possible, as the end user can assemble all the pieces together to create his own type of robot!
 We divided the robot into 3 parts:
