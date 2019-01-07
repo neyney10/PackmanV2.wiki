@@ -1,4 +1,4 @@
-# SonicAlgoritmV1
+# Robot's algorithms
 ## The very first
 This is the first algorithm we implemented, as its a naive - greedy choice at heart, with weak maneuvers as he cannot walk around walls.
 
