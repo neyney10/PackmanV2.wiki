@@ -18,6 +18,7 @@ We divided the robot into 3 parts:
 - The Strategy algorithm - which are one of the above.
 - The Path Finding algorithm (Such as Dijkstra) which the strategy algorithm can use.
 - and the robot itself.
+
 ( this is not a UML but a general example of what we meant, in real implementation, the robot will use the algorithm through interfaces, same about the path finding algorithm.)
 ![](https://github.com/neyney10/PackmanV2/blob/master/Other/GitHubMedia/RobotStructure.png)
 
