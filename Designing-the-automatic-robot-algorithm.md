@@ -20,6 +20,8 @@ We divided the robot into 3 parts:
 - and the robot itself.
 
 ![](https://github.com/neyney10/PackmanV2/blob/master/Other/GitHubMedia/RobotStructure.png)
+
+for a full UML diagram, see: [https://github.com/neyney10/PackmanV2/blob/master/Other/GitHubMedia/RobotUML.jpg](Robot UML)
 # Integration with Play
 ## The "AutomaticRobot" class Interface
 Because the only way we can control the player in game using the "Play" server is by giving the player's next orientation passed into the "Play.rotate(orientation)" and initializing starting position of the player using the "Play.initLocation(Location)" we created the following interface:
